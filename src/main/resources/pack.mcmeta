@@ -2,6 +2,5 @@
     "pack": {
         "description": "better_bee_nest_shearing resources",
         "pack_format": 15
-        ,"forge:server_data_pack_format": 12
     }
 }
